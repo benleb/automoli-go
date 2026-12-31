@@ -1,6 +1,6 @@
 module github.com/benleb/automoli-go
 
-go 1.23.2
+go 1.25.0
 
 require (
 	github.com/charmbracelet/lipgloss v1.0.0
@@ -43,7 +43,7 @@ require (
 	go.uber.org/atomic v1.11.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/sys v0.26.0 // indirect
-	golang.org/x/text v0.19.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
